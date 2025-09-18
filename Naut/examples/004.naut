@@ -1,0 +1,15 @@
+mut start: integer = time("seconds");
+
+func fibo(num: integer) integer {
+  if (num <= 1) {
+    return num;
+  };
+
+  return fibo(num - 1) + fibo(num - 2);
+};
+
+result: integer = fibo(28);
+mut end: integer = time("seconds");
+final: integer = end - start;
+
+print(fargs("Resultado: {}, Tempo(s): {}", result, final));

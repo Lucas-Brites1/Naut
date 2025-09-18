@@ -1,0 +1,7 @@
+func teste(num: int) int {
+  mut valor: int = num + 5;
+  return valor;
+}
+
+//print(valor); // tem que dar erro <- Variable not found
+print(teste(20));

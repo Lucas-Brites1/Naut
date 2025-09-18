@@ -1,0 +1,9 @@
+test: arr[int] = [12, 5, 4];
+val0: integer = test[0];
+
+test2: ians = ["Lucas", 12, true, false, 12*4, "cool"];
+
+for i:int in 0..=5 {
+  print(test2[i]);
+}
+
